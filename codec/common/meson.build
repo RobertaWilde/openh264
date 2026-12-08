@@ -5,6 +5,7 @@ cpp_sources = [
   'src/crt_util_safe_x.cpp',
   'src/deblocking_common.cpp',
   'src/expand_pic.cpp',
+  'src/gop_reorg.cpp',
   'src/intra_pred_common.cpp',
   'src/mc.cpp',
   'src/memory_align.cpp',

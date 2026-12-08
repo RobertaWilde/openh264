@@ -5,3 +5,9 @@ EXPORTS
     WelsDestroySVCEncoder
     WelsGetCodecVersion
     WelsGetCodecVersionEx
+    GopReorg_ReorganizeOrder
+    GopReorg_ReorganizeSegments
+    GopReorg_FreeResult
+    GopReorg_DumpTable
+    GopReorg_FrameTypeName
+    GopReorg_IssueCodeName
